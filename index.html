@@ -1,5 +1,21 @@
 <!doctype html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="原發性醛固酮增多症 PA 診斷與治療互動導航：ARR 計算、藥物干擾、抑制試驗、AVS 與 MRA。依 Endocrine Society 2025 指引。"><title>PA 臨床導航｜原發性醛固酮增多症</title><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./teach.css?v=1.3"><script type="module" src="./app.mjs"></script><script type="module" src="./teach.mjs?v=1.3"></script></head>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="原發性醛固酮增多症 PA 診斷與治療互動導航：ARR 計算、藥物干擾、抑制試驗、AVS 與 MRA。依 Endocrine Society 2025 指引。"><title>PA 臨床導航｜原發性醛固酮增多症</title><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./teach.css?v=1.3"><script type="module" src="./app.mjs"></script><script type="module" src="./teach.mjs?v=1.3"></script><style data-paper-lead-style>
+ .paper-spotlight{display:none}
+ @media print {
+  .paper-spotlight{
+   display:block!important;box-sizing:border-box;color:#17232e;
+   background:#edf4f6;border:1pt solid #708591;border-inline-start:3pt solid #1c4861;
+   padding:6pt 9pt;margin:0 0 8pt;break-inside:avoid;font:10.5pt/1.4 system-ui,"Noto Sans TC","Microsoft JhengHei",sans-serif;
+   print-color-adjust:exact;-webkit-print-color-adjust:exact;overflow-wrap:anywhere;
+  }
+  body>.paper-spotlight{max-width:100%;margin-inline:0}
+  .paper-spotlight h2{font-size:13pt;color:#1c4861;margin:0 0 3pt;break-after:avoid}
+  .paper-spotlight p{margin:2pt 0;color:#17232e}
+  .paper-spotlight small{display:block;color:#3a4755;margin-top:3pt;font-size:8.5pt}
+  .paper-spotlight b{font-weight:750}
+ }
+ </style>
+</head>
 <body><a class="skip" href="#content">跳至主要內容</a><header class="top"><div class="brand"><b>PA</b>臨床導航</div><div class="edition">ENDOCRINE SOCIETY 2025 · CLINICAL COMPANION</div><span class="tag">診斷 → 定側 → 治療</span></header>
 <main id="content"><section class="hero"><div><div class="eyebrow">PRIMARY ALDOSTERONISM</div><h1>從高血壓線索，<br>走向精準的 PA 治療。</h1><p>輸入檢驗與臨床情境，釐清篩檢結果、檢查干擾與下一步。以 2025 國際指引為核心，協助臨床判讀與教學。</p></div><aside class="hero-aside"><span class="eyebrow">2025 GUIDELINE UPDATE</span><h3>正常血鉀，也不能排除 PA。</h3><p class="hint">建議所有高血壓患者接受篩檢（條件式建議）；是否做抑制試驗，取決於生化證據與手術意願。</p><div class="path"><span>01 篩檢</span> → <span>02 定側</span> → <span>03 治療</span></div></aside></section>
 <nav class="nav" aria-label="功能導覽"><button class="active" data-tab="screen" aria-current="page">01　篩檢與 ARR</button><button data-tab="workup">02　確認與定側</button><button data-tab="treatment">03　治療與追蹤</button><button data-tab="learn">04　教學病例</button><button data-tab="quiz">05　考題</button><button data-tab="map">06　心智圖</button></nav>
@@ -15,4 +31,48 @@
 <section id="learn" class="panel" hidden><div class="screen-title"><div class="step">LEARN BY CASE</div><h2>用九個病例，練習臨床分流</h2><p class="muted">以下均為虛構教學情境。載入後可調整數值，觀察判讀改變。01–03 練篩檢分流，04–09 走完定側、手術、MRA 滴定與懷孕。</p></div><div class="case-grid"><article class="card"><span class="pill">CASE 01 · 藥物干擾</span><h3>ARR 高，就一定是 PA？</h3><p>PAC 12 ng/dL、PRA 0.2、K 4.1，使用 bisoprolol。先思考 β-blocker 如何影響分母。</p><button class="btn" data-case="beta">載入病例 01 →</button></article><article class="card"><span class="pill">CASE 02 · 典型表現</span><h3>是否需要抑制試驗？</h3><p>PAC 35 ng/dL、PRA 0.1、K 3.0，抗藥性高血壓，希望接受手術評估。</p><button class="btn" data-case="classic">載入病例 02 →</button></article><article class="card"><span class="pill">CASE 03 · CKD</span><h3>先注意檢查與治療安全</h3><p>PAC 22 ng/dL、PRA 0.4、K 4.8、eGFR 24，合併心衰竭，目前不考慮手術。</p><button class="btn" data-case="ckd">載入病例 03 →</button></article></div><div class="t-section"><div class="step">FROM SCREENING TO FOLLOW-UP</div><h2>進階病例 04–09</h2></div><div id="teach-cases"></div><div class="card"><h2>快速自我測驗</h2><p>已確診 PA，CT 顯示左側 1.2 cm 結節。一般情況下，手術前最重要的下一步是？</p><div class="quiz-options"><button class="btn" data-answer="wrong">直接切除左側腎上腺</button><button class="btn" data-answer="right">以 AVS 確認分泌側</button><button class="btn" data-answer="wrong">正常血鉀即可排除 PA</button></div><p id="quiz-feedback" aria-live="polite"></p><p class="hint">完整 20 題請到「05　考題」。</p></div></section>
 <section id="quiz" class="panel" hidden><div class="screen-title"><div class="step">SELF-ASSESSMENT</div><h2>考題 20 題：基礎 10＋高階 10</h2><p class="muted">單選。作答後立即顯示解析與依據；不存檔，重新整理即歸零。</p></div><div class="t-bar"><div class="t-filter" role="group" aria-label="篩選難度"><button type="button" data-filter="all">全部</button><button type="button" data-filter="basic">基礎</button><button type="button" data-filter="advanced">高階</button></div><div class="t-score"><span id="quiz-score" aria-live="polite"></span><button type="button" class="btn" id="quiz-reset">重新作答</button></div></div><div id="quiz-list"></div></section>
 <section id="map" class="panel" hidden><div class="screen-title"><div class="step">MIND MAP</div><h2>診斷與治療心智圖</h2><p class="muted">點分支可收合。界值需配合當地檢驗法。</p><button type="button" class="btn" id="map-toggle">全部收合</button></div><div id="map-tree"></div></section>
-<footer><strong>依據與版本</strong><p>2025 Endocrine Society Clinical Practice Guideline · v1.3 · 2026-11-01。指引多項建議為條件式且證據確定性有限，應配合地方檢驗法與專科資源。此頁為臨床流程整理，不取代醫師判斷。</p><p><a href="https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2" target="_blank" rel="noopener">Endocrine Society 指引摘要</a> · <a href="https://doi.org/10.1210/clinem/dgaf284" target="_blank" rel="noopener">JCEM 指引全文</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10765003/" target="_blank" rel="noopener">2023 韓國內分泌學會共識</a></p><p>篩檢、定側與治療建議來源：2025 指引建議 3–10／表 5；抑制試驗流程與界值來源：指引表 8（Fludrocortisone 試驗指引未列界值）。鹽負荷禁忌亦參考 2023 共識。所有病例皆為虛構；不傳送輸入資料、不使用追蹤分析。</p><p>教學內容另參考：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5572673/" target="_blank" rel="noopener">PASO 共識 2017</a>（術後結果）· <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5953512/" target="_blank" rel="noopener">Hundemer 2018</a>（renin 與預後）· <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12259235/" target="_blank" rel="noopener">AVS 回顧 2025</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11095898/" target="_blank" rel="noopener">MRA 治療中 AVS 2024</a>。術後第一天處置、懷孕與 FH-I 用藥，2025 指引未詳述，出自 2023 韓國共識。</p></footer></main><noscript>此工具需要啟用 JavaScript 才能計算；靜態說明仍可閱讀。</noscript></body></html>
+<footer><strong>依據與版本</strong><p>2025 Endocrine Society Clinical Practice Guideline · v1.3 · 2026-11-01。指引多項建議為條件式且證據確定性有限，應配合地方檢驗法與專科資源。此頁為臨床流程整理，不取代醫師判斷。</p><p><a href="https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2" target="_blank" rel="noopener">Endocrine Society 指引摘要</a> · <a href="https://doi.org/10.1210/clinem/dgaf284" target="_blank" rel="noopener">JCEM 指引全文</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10765003/" target="_blank" rel="noopener">2023 韓國內分泌學會共識</a></p><p>篩檢、定側與治療建議來源：2025 指引建議 3–10／表 5；抑制試驗流程與界值來源：指引表 8（Fludrocortisone 試驗指引未列界值）。鹽負荷禁忌亦參考 2023 共識。所有病例皆為虛構；不傳送輸入資料、不使用追蹤分析。</p><p>教學內容另參考：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5572673/" target="_blank" rel="noopener">PASO 共識 2017</a>（術後結果）· <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5953512/" target="_blank" rel="noopener">Hundemer 2018</a>（renin 與預後）· <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12259235/" target="_blank" rel="noopener">AVS 回顧 2025</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11095898/" target="_blank" rel="noopener">MRA 治療中 AVS 2024</a>。術後第一天處置、懷孕與 FH-I 用藥，2025 指引未詳述，出自 2023 韓國共識。</p></footer></main><noscript>此工具需要啟用 JavaScript 才能計算；靜態說明仍可閱讀。</noscript><script data-paper-lead-rules>
+ (() => {
+  const config={"file":"index.html","rows":[["評估結果","#result h2"],["高風險提示","#highRisk"]]};
+  const wraps = '#paper-spotlight';
+  const clear=()=>document.querySelector(wraps)?.remove();
+  const normalize=s=>String(s).replace(/\s+/g,' ').trim();
+  function shown(node,root,locked){
+   for(let cur=node;cur&&cur!==root;cur=cur.parentElement){
+    if(cur.hidden||cur.getAttribute('aria-hidden')==='true'||cur.style.display==='none'||cur.classList.contains('empty')||cur.classList.contains('d-none'))return false;
+    if(!locked){const st=getComputedStyle(cur);if(st.display==='none'||st.visibility==='hidden')return false;}
+   }
+   return !!node?.isConnected;
+  }
+  function prepare(){
+   clear();
+   const root=config.scope?document.querySelector(config.scope):document.body;
+   if(!root||(!config.locked&&!shown(root,document.documentElement,false)))return;
+   if(config.guard&&!config.guard.some(sel=>[...root.querySelectorAll(sel)].some(n=>shown(n,root,config.locked))))return;
+   const rows=[];let size=0;
+   for(const [label,selector] of config.rows){
+    const values=[...new Set([...root.querySelectorAll(selector)]
+      .filter(n=>shown(n,root,config.locked))
+      .map(n=>normalize(n.innerText||n.textContent))
+      .filter(t=>t&&t.length<=220&&!/^(?:[-—–.]+|待輸入|待填寫|未填|未評估|尚未產生報告。?)$/.test(t)&&!/^(?:請(?:先)?輸入|尚未填寫|尚未評估)/.test(t)))];
+    const joined=values.join('；');
+    if(joined&&joined.length<=250&&size+joined.length<=550){ rows.push([label,joined]);size+=joined.length; }
+   }
+   if(!rows.length)return;
+   const panel=document.createElement('aside');panel.className='paper-spotlight';panel.id='paper-spotlight';
+   const head=document.createElement('h2');head.textContent='列印重點';panel.append(head);
+   for(const [label,value] of rows){
+    const p=document.createElement('p'),b=document.createElement('b');
+    b.textContent=label+'：';p.append(b,document.createTextNode(value));panel.append(p);
+   }
+   const note=document.createElement('small');note.textContent='摘自本頁既有結果；完整判讀與限制見下方。';panel.append(note);
+   const title=[...root.querySelectorAll(config.title||':scope > h1,:scope > .print-header,:scope > .print-head,:scope > header')].find(n=>n.parentElement===root&&shown(n,root,config.locked));
+   if(title)title.after(panel);else root.prepend(panel);
+  }
+  const wire=()=>window.addEventListener('beforeprint',prepare);
+  if(document.readyState==='complete')wire();else window.addEventListener('load',wire,{once:true});
+  window.addEventListener('afterprint',clear);
+  window.addEventListener('pagehide',clear);
+ })();
+ </script>
+</body></html>
